@@ -1,5 +1,3 @@
-# ArrayStream
-
 The ArrayStream is a simple implementation of the [Stream][] interface, for displaying a JavaScript array containing image items.
 
 ## new VirtualBookshelf.ArrayStream(array, options)
