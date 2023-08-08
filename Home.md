@@ -21,7 +21,7 @@ Guide
 	- [Train with Details](https://curtinlibrary.github.io/virtual-bookshelf/examples/train-with-details.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/train-with-details.html))
 	- [Carousel JSON File](https://curtinlibrary.github.io/virtual-bookshelf/examples/carousel-json.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/carousel-json.html))
 	- [Bookshelf JSON Files](https://curtinlibrary.github.io/virtual-bookshelf/examples/bookshelf-multiple-json.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/bookshelf-multiple-json.html))
-- [Editing and Compiling](Editing)
+- [Editing and Compiling](Editing-and-Compiling)
 
 API Reference
 -------------
