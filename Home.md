@@ -7,7 +7,7 @@ Guide
 -----
 
 - [Downloading](Downloading)
-- [Step by Step](StepByStep)
+- [Step by Step](Step-By-Step)
 - Examples
 	- [Bookshelf](https://curtinlibrary.github.io/virtual-bookshelf/examples/bookshelf.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/bookshelf.html))
 	- [Carousel](https://curtinlibrary.github.io/virtual-bookshelf/examples/carousel.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/carousel.html))
