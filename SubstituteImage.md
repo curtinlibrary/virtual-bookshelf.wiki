@@ -1,5 +1,3 @@
-# SubstituteImage
-
 The SubstituteImage class is responsible for loading images, and creating a substitute graphic if that image fails to load.  Substitute images are constructed from a title, subtitle and list of authors, and require a style sheet for customisation of its appearance.
 
 Refer to the [Bookshelf with Substitutes Images](http://curtin-library.bitbucket.org/virtual-bookshelf/examples/bookshelf-substitutes.html) ([source](https://bitbucket.org/curtin-library/virtual-bookshelf/raw/master/examples/bookshelf-substitutes.html)) example for a css file suited to displaying 200 pixel-high images.
