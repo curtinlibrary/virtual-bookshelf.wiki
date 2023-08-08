@@ -1,5 +1,3 @@
-# Bookshelf
-
 A Bookshelf is a sideways-scrolling display of items.  All items are the same size, and may contain arbitrary HTML.
 
 ## new VirtualBookshelf.Bookshelf(element, options)
