@@ -1,5 +1,3 @@
-# Downloading
-
 To begin, [download the Virtual Bookshelf project][zip], then extract the .zip contents.  Inside will contain:
 
 - `/examples/` Example pages that use the Virtual Bookshelf.
