@@ -11,4 +11,4 @@ The [examples][] directory is a good place to start.  Once you understand what y
 
 [zip]: https://github.com/curtinlibrary/virtual-bookshelf/archive/refs/heads/main.zip
 [Examples]: Home
-[Step by Step]: StepByStep
+[Step by Step]: Step-By-Step
