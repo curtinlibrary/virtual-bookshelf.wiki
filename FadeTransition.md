@@ -1,5 +1,3 @@
-# FadeTransition
-
 FadeTransition is a utility class for fading in and out elements using its CSS opacity.  It will only allow one element to be visible at a time, no matter how fast it is called.
 
 ## new VirtualBookshelf.FadeTransition(container, outDuration, inDelay, inDuration)
