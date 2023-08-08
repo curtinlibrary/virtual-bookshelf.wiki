@@ -1,5 +1,3 @@
-# Step by Step
-
 You must include both [jQuery][] and `bookshelf.js` in your page.  The [examples][] use a recent version of [jQuery hosted by Google][jQueryGoogle], but much older versions will also work.
 
 	<head>
