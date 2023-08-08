@@ -1,5 +1,3 @@
-# JSONStream
-
 The JSONStream is an implementation of the [Stream][] interface, for loading items from JSON files.
 
 ## new VirtualBookshelf.JSONStream(baseURL)
