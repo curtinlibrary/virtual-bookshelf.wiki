@@ -1,6 +1,3 @@
-Editing and Compiling
-=====================
-
 The source for the Virtual Bookshelf is in the project's `src` directory.  This contains a collection of .js files which can be compiled together using the [Google Closure Compiler][closure], to produce a minified `public/bookshelf.js`:
 
 	cd src
