@@ -12,5 +12,5 @@ To begin, [download the Virtual Bookshelf project][zip], then extract the .zip c
 The [examples][] directory is a good place to start.  Once you understand what you can do, you'll want to have a look at the HTML source code.  The [Step by Step][] page documents the important parts every virtual bookshelf HTML page requires.
 
 [zip]: https://github.com/curtinlibrary/virtual-bookshelf/archive/refs/heads/main.zip
-[Examples]: ../wiki
+[Examples]: https://github.com/curtinlibrary/virtual-bookshelf/wiki
 [Step by Step]: StepByStep
