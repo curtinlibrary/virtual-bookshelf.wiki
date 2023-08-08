@@ -9,7 +9,7 @@ Guide
 - [Downloading](Downloading)
 - [Step by Step](StepByStep)
 - Examples
-	- [Bookshelf](http://curtin-library.bitbucket.org/virtual-bookshelf/examples/bookshelf.html) ([source](https://bitbucket.org/curtin-library/virtual-bookshelf/raw/master/examples/bookshelf.html))
+	- [Bookshelf](https://curtinlibrary.github.io/virtual-bookshelf/examples/bookshelf.html) ([source](https://raw.githubusercontent.com/curtinlibrary/virtual-bookshelf/main/examples/bookshelf.html))
 	- [Carousel](http://curtin-library.bitbucket.org/virtual-bookshelf/examples/carousel.html) ([source](https://bitbucket.org/curtin-library/virtual-bookshelf/raw/master/examples/carousel.html))
 	- [Train](http://curtin-library.bitbucket.org/virtual-bookshelf/examples/train.html) ([source](https://bitbucket.org/curtin-library/virtual-bookshelf/raw/master/examples/train.html))
 	- [Non-looping Bookshelf](http://curtin-library.bitbucket.org/virtual-bookshelf/examples/bookshelf-non-looping.html) ([source](https://bitbucket.org/curtin-library/virtual-bookshelf/raw/master/examples/bookshelf-non-looping.html))
