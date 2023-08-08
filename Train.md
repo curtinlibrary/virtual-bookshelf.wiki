@@ -1,5 +1,3 @@
-# Train
-
 A Train displays a series of small items with one large focused item.  Each item may be constructed from any HTML elements, as long as they can be correctly scaled by modifying the `width` and `height` CSS values of the top element.  Some browsers like Chrome, Safari and Firefox use accelerated effects that do not have these restrictions, so be sure to test your page in older browsers like Internet Explorer 9.
 
 If you would like to display anything more complex than an image, you will want to use a [Bookshelf][].
